@@ -30,7 +30,7 @@ That feeling matters.
 
 That emotional ownership directly translates into kick-ass retention rates. People don't churn from tools they create or shape.
 
-The opposite approach—doing everything for customers—has catastrophic consequences.
+The opposite approach — doing everything for customers — has catastrophic consequences.
 
 Customers never become autonomous. They can't move without you.
 

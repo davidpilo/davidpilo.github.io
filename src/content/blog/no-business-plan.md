@@ -15,12 +15,12 @@ Don't get me wrong, I am not siding on having 0 plans but as a founder, it shoul
 
 Which makes today mildly ironic.
 
-Six years in. ~$8M in ARR. And for the first time in Walcu's short history, we're building a proper financial analysis report—with external help.
+Six years in. ~$8M in ARR. And for the first time in Walcu's short history, we're building a proper financial analysis report — with external help.
 
 Yes. I've succumbed.
 
 Despite being stubborn as a mule about these things, we've decided this is a reasonable moment to allow ourselves a small distraction. Not because I've changed my mind about it, but because I can afford the learning experience.
 
-I'm pretty sure I'll learn a lot from the process. And who knows—maybe I'll finally understand what these exercises are actually good for.
+I'm pretty sure I'll learn a lot from the process. And who knows — maybe I'll finally understand what these exercises are actually good for.
 
 At the very least, it feels like the right time to find out.

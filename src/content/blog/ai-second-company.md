@@ -3,7 +3,7 @@ title: "We Are an AI-Second Company"
 date: 2026-07-26
 ---
 
-*We are an AI-second company—and we don’t lead with AI.*
+*We are an AI-second company — and we don’t lead with AI.*
 
 Last week, while watching the World Cup final, I couldn’t help but notice Lenovo’s advertising around the pitch.
 
@@ -19,7 +19,7 @@ It isn’t.
 
 If the most important thing you can say about your company is that it uses AI, what does your company actually stand for?
 
-Lenovo isn’t an AI company. It’s a company that builds excellent enterprise infrastructure and some of the best laptops ever made. I owned—and loved—several ThinkPad T-series laptops back in the day.
+Lenovo isn’t an AI company. It’s a company that builds excellent enterprise infrastructure and some of the best laptops ever made. I owned — and loved — several ThinkPad T-series laptops back in the day.
 
 AI is an ingredient. A capability. Infrastructure that, in many cases, is powered by someone else’s models.
 
@@ -31,8 +31,8 @@ That’s why we barely mention AI in our own messaging.
 
 Not because we don’t believe in it. Quite the opposite: we probably ship more AI capabilities than many of our competitors.
 
-We just don’t think “contains AI” is a compelling value proposition—or a meaningful differentiator.
+We just don’t think “contains AI” is a compelling value proposition — or a meaningful differentiator.
 
 People buy products. AI can make your product better, just as it can make your competitors’ products better.
 
-Stop worrying about leading with AI. Build a better product—and lead with that.
+Stop worrying about leading with AI. Build a better product — and lead with that.

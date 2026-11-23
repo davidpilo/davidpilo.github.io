@@ -12,7 +12,7 @@ I'd seen this movie too many times: companies whose managers don't actually do t
 Today, at 50+ employees, we still don't have managers.
 Instead, we have mentors.
 
-This wasn't accidental. From day one, we never used the word manager. We focused on growing exceptional individual contributors—people who were already doing excellent work and had the natural ability to influence others.
+This wasn't accidental. From day one, we never used the word manager. We focused on growing exceptional individual contributors — people who were already doing excellent work and had the natural ability to influence others.
 
 These individuals were already respected and admired by their peers. Mentees wanted to listen to them, to follow their lead.
 
